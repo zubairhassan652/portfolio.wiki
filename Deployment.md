@@ -106,12 +106,16 @@ sudo certbot --nginx
 
 # Enable firewall rules for listing on a server
 
+```
 sudo ufw status  // it will say our firewall is inactive
 sudo ufw enable  // it will enable our firewall
-sudo ufw app list // it will list the apps 
+sudo ufw app list // it will list the apps
+``` 
 
 If we check the status now it will be active But if we want to access our application we won't be able to do it because the firewall will block us. To allow access we need to run the following command(s).
 
+```
 sudo ufw allow 'Nginx HTTP'  // to allow http only (enough for now)
 sudo ufw allow 'Nginx HTTPS'  // to allow https 
 sudo ufw allow 'Nginx Full'  // to allow full nginx
+```
